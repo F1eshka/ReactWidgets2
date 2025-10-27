@@ -1,0 +1,15 @@
+.products-page-layout {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    align-items: flex-start; 
+}
+
+.sidebar {
+    flex: 1;
+    max-width: 300px; 
+}
+
+.main-content {
+    flex: 3;
+}

@@ -1,0 +1,84 @@
+.calculator-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Основной контейнер калькулятора */
+.calculator {
+    width: 320px;
+    background-color: #1c1c1c;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Экран калькулятора */
+.display {
+    background-color: #1c1c1c;
+    color: #ffffff;
+    font-size: 72px;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    font-weight: 300;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Сетка для кнопок */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* Стили для всех кнопок */
+.buttons button {
+    height: 65px;
+    border-radius: 50%;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.2s ease;
+}
+
+/* Стили для кнопок с цифрами (серые) */
+.button-digit {
+    background-color: #505050;
+}
+
+.button-digit:hover {
+    background-color: #6d6d6d;
+}
+
+/* Стили для кнопок-операторов (оранжевые) */
+.button-operator {
+    background-color: #ff9500;
+}
+
+.button-operator:hover {
+    background-color: #ffab3e;
+}
+
+/* Кнопка "=" (оранжевая, но может отличаться) */
+.button-equals {
+    background-color: #ff9500;
+    grid-column: span 2;
+    border-radius: 40px;
+}
+
+.button-equals:hover {
+    background-color: #ffab3e;
+}
+
+/* Отдельный стиль для кнопки "0", чтобы она занимала 2 колонки */
+.buttons button:nth-last-child(3) {
+    grid-column: span 2;
+    border-radius: 40px;
+}
